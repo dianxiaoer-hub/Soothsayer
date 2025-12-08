@@ -1,0 +1,14 @@
+[
+  {
+    "id": "01",
+    "name": "魔术师",
+    "interpretation": "代表创造力、行动力、新开始，暗示当前有能力实现目标，需把握机会。",
+    "image": "tarot_01_magician"
+  },
+  {
+    "id": "02",
+    "name": "女祭司",
+    "interpretation": "代表直觉、神秘、内省，暗示需倾听内心声音，不宜冲动决策。",
+    "image": "tarot_02_high_priestess"
+  }
+]
